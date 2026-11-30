@@ -4,8 +4,13 @@
   "version": "v3.0.0",
   "commit_sha": "55795d86b4566d300d237883103f052125cc7508",
   "url": "https://github.com/mdecoleman/pr-branch-name",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/mdecoleman/pr-branch-name/v3.0.0/sha256-d939f32eb5803a8134ccf79f5b2d9a443cf5250c2d1d55755f6d9b978e8e1ff1.tar.gz",
+    "sha256": "d939f32eb5803a8134ccf79f5b2d9a443cf5250c2d1d55755f6d9b978e8e1ff1",
+    "size_bytes": 542213
+  }
 }
